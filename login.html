@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Login to HostelSync and manage hostel operations securely."
+    />
+    <title>Login | HostelSync</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/login.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header">
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <i class="fa-solid fa-building-columns"></i>
+          <span>HostelSync</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="login.html" class="active">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Login Section -->
+    <main class="login-page">
+      <!-- Welcome Panel -->
+      <section class="welcome-panel" aria-label="Welcome information">
+        <div class="welcome-copy">
+          <p class="eyebrow">Secure Access</p>
+          <h1>Welcome Back!</h1>
+          <p>
+            Manage your hostel activities efficiently from one secure platform.
+            Log in to access your dashboard.
+          </p>
+          <ul class="welcome-points">
+            <li><i class="fa-solid fa-circle-check"></i> Real-time hostel updates</li>
+            <li><i class="fa-solid fa-circle-check"></i> Quick complaint tracking</li>
+            <li><i class="fa-solid fa-circle-check"></i> Smart room and attendance management</li>
+          </ul>
+        </div>
+        <div class="welcome-illustration">
+          <img
+            src="https://placehold.co/600x520?text=HostelSync+Dashboard"
+            alt="Hostel management illustration"
+          />
+        </div>
+      </section>
+
+      <!-- Login Card -->
+      <section class="login-card" aria-labelledby="login-heading">
+        <div class="card-header">
+          <p class="eyebrow">Member Login</p>
+          <h2 id="login-heading">Login to HostelSync</h2>
+          <p>Enter your credentials to continue.</p>
+        </div>
+
+        <form class="login-form" novalidate>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-envelope"></i>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+              />
+            </div>
+            <p class="error-message" id="email-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="input-with-icon password-wrapper">
+              <i class="fa-solid fa-lock"></i>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+              />
+              <button type="button" class="toggle-password" aria-label="Show password">
+                <i class="fa-solid fa-eye"></i>
+              </button>
+            </div>
+            <p class="error-message" id="password-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="role">Login Role</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-user-shield"></i>
+              <select id="role" name="role">
+                <option value="">Select role</option>
+                <option value="student">Student</option>
+                <option value="admin">Admin</option>
+              </select>
+            </div>
+            <p class="error-message" id="role-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-row">
+            <label class="checkbox-label">
+              <input type="checkbox" name="remember" />
+              <span>Remember Me</span>
+            </label>
+            <a href="forgot-password.html" class="forgot-link">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Login</button>
+          <a href="register.html" class="btn btn-secondary">Create New Account</a>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+          <div class="separator"><span>or</span></div>
+
+          <div class="social-buttons">
+            <button type="button" class="btn btn-social">
+              <i class="fa-brands fa-google"></i>
+              Continue with Google
+            </button>
+            <button type="button" class="btn btn-social">
+              <i class="fa-brands fa-microsoft"></i>
+              Continue with Microsoft
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Contact Info</h3>
+        <p>Email: support@hostelsync.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+      <div class="footer-column">
+        <h3>Social Media</h3>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+      <p class="footer-copyright">© 2026 HostelSync. All rights reserved.</p>
+    </footer>
+
+    <script src="js/login.js" defer></script>
+  </body>
+</html>
